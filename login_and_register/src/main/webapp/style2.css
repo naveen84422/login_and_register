@@ -1,0 +1,130 @@
+body {
+	font-family: 'Poppins', sans-serif;
+	margin: 0;
+	background: #f0f2f5;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+.container {
+	display: flex;
+	width: 800px;
+	max-width: 95%;
+	background: #fff;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Left side: Welcome message */
+.welcome-side {
+	width: 50%;
+	background: linear-gradient(170deg, #3b82f6, #2563eb);
+	color: #fff;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	padding: 40px 20px;
+}
+
+.welcome-side h2 {
+	margin-bottom: 15px;
+	font-weight: 600;
+}
+
+.welcome-side p {
+	font-size: 15px;
+	line-height: 1.6;
+}
+
+/* Right side: Signup form */
+.form-side {
+	width: 50%;
+	padding: 40px 30px;
+}
+
+.form-side h2 {
+	text-align: center;
+	margin-bottom: 25px;
+	font-weight: 600;
+	color: #333;
+}
+
+.form-side form {
+	display: flex;
+	flex-direction: column;
+}
+
+.form-side input {
+	margin-bottom: 15px;
+	padding: 12px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 14px;
+	font-family: inherit;
+	transition: 0.3s ease;
+}
+
+.form-side input:focus {
+	outline: none;
+	border-color: #2563eb;
+	box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+}
+
+.form-side button {
+	margin-top: 10px;
+	padding: 14px;
+	border: none;
+	border-radius: 6px;
+	background: #2563eb;
+	color: #fff;
+	font-weight: 600;
+	cursor: pointer;
+	transition: 0.3s ease;
+}
+
+.form-side button:hover {
+	background: #1d4ed8;
+}
+
+/* Social buttons */
+.social-login {
+	margin-top: 20px;
+	text-align: center;
+}
+
+.social-login span {
+	display: block;
+	margin-bottom: 10px;
+	color: #555;
+}
+
+.social-login a {
+	display: inline-block;
+	margin: 0 6px;
+	width: 36px;
+	height: 36px;
+	line-height: 36px;
+	border-radius: 50%;
+	color: #fff;
+	font-size: 16px;
+	text-align: center;
+	background: #3b5998;
+	/* Facebook default */
+	transition: 0.3s ease;
+}
+
+.social-login a.google {
+	background: #db4a39;
+}
+
+.social-login a.linkedin {
+	background: #0e76a8;
+}
+
+.social-login a:hover {
+	opacity: 0.8;
+}

@@ -1,0 +1,121 @@
+body {
+	font-family: 'Poppins', sans-serif;
+	margin: 0;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: #f0f2f5;
+}
+
+.container {
+	display: flex;
+	width: 800px;
+	max-width: 95%;
+	height: 420px;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+	overflow: hidden;
+}
+
+/* Left side: login form */
+.forms-container {
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+	/* Stack forms vertically */
+	justify-content: center;
+	align-items: center;
+	padding: 30px;
+}
+
+.forms-container form {
+	display: flex;
+	flex-direction: column;
+	/* Stack inputs and buttons vertically */
+	width: 100%;
+	max-width: 280px;
+	margin-bottom: 20px;
+}
+
+.forms-container h2 {
+	margin-bottom: 20px;
+	font-weight: 600;
+	color: #333;
+	text-align: center;
+}
+
+.forms-container input,
+.forms-container button {
+	margin: 10px 0;
+	padding: 12px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 14px;
+	font-family: inherit;
+}
+
+.forms-container input:focus {
+	outline: none;
+	border-color: #059669;
+	box-shadow: 0 0 5px rgba(5, 150, 105, 0.5);
+}
+
+.forms-container button {
+	background: #059669;
+	color: #fff;
+	border: none;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.3s ease;
+	margin-top: 10px;
+}
+
+.forms-container button:hover {
+	background: #047857;
+}
+
+
+
+
+#forget-password {
+	display: inline;
+	padding: 0;
+	margin: 15px;
+	color: #007BFF;
+	cursor: pointer;
+	text-align: right;
+	font-size: 14px;
+}
+
+#forget-password:hover {
+	text-decoration: underline;
+}
+
+
+
+
+
+/* Right side: intro text */
+.intros-container {
+	width: 50%;
+	background: linear-gradient(170deg, #34d399, #059669);
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	padding: 40px 30px;
+}
+
+.intros-container h2 {
+	margin-bottom: 12px;
+	font-weight: 600;
+}
+
+.intros-container p {
+	font-size: 15px;
+	line-height: 1.6;
+	opacity: 0.95;
+}

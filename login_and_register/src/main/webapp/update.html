@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<link rel="stylesheet" href="style2.css">
+	<meta charset="UTF-8">
+	<title>Update Page</title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+	<div class="container">
+
+		<!-- Left side: welcome message -->
+		<div class="welcome-side">
+			<div>
+				<h2>Forgot Password</h2>
+				<p>Enter your registered name and create a new password.</p>
+			</div>
+		</div>
+
+		<!-- Right side: Update form -->
+		<div class="form-side">
+			<h2>Update password</h2>
+			<form action="callingUpdatePassword" method="post">
+				<input type="text" name="name" placeholder="Username" required>
+				<input type="password" name="password" placeholder="Password">
+				<input type="password" name="ConfirmPassword" placeholder="Confirm Password">
+
+				<button type="submit">Update</button>
+			</form>
+		</div>
+	</div>
+</body>
+
+</html>
